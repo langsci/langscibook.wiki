@@ -1,0 +1,4 @@
+You can download the latest stable release from [http://langsci-press.org/software] (under development)
+
+You can get the development version from [https://github.com/langsci/latex/archive/master.zip] or check out
+ git clone https://github.com/langsci/latex.git
