@@ -1,0 +1,9 @@
+Welcome to the lsp-latex wiki!
+
+This wiki covers the installation of the lsp packages and troubleshooting
+
+* [[installing LaTeX]]
+* [[using LaTeX]]
+* [[installing LSP]]
+* [[font issues]] 
+
