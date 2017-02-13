@@ -1,12 +1,13 @@
-Welcome to the lsp-latex wiki!
+Welcome to the LangSci LaTeX wiki
 
-This wiki covers the installation of the lsp packages and troubleshooting
+This wiki covers the installation of the langsci packages and troubleshooting
 
 * installing LaTeX
 ** [[installing LaTeX on Windows]]
 ** [[installing LaTeX on Mac]]
 ** [[installing LaTeX on Linux]]
+* [[installing LangSci]]
 * [[using LaTeX]]
-* [[installing LSP]]
-* [[font issues]] 
+** [[Troubeshooting]]
+
 
