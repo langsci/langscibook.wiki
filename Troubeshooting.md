@@ -42,10 +42,23 @@ add the missing `\\`
 ```
 
 # not in outer par mode 
--  most likely cause
--  prototypical example
--  remedy
+-  most likely cause: you have nested `{table}` or `{figure}` environments
+-  prototypical example:
+```
+\begin{figure}
+   \begin{table}
+       ...
+   \end{table}
+\end{figure}
+```
+-  remedy: remove the extra environment
 -  fixed example
+```
+\begin{figure} 
+       ... 
+\end{figure}
+```
+
 
 # begin{xxx} finished by end{yyy}
 -   most likely cause
