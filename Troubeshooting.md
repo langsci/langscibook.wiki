@@ -41,7 +41,7 @@ add the missing `\\`
 \glt `This does not work'
 ```
 
-# no in outer par mode 
+# not in outer par mode 
 -  most likely cause
 -  prototypical example
 -  remedy
@@ -54,10 +54,59 @@ add the missing `\\`
 -  fixed example
 
 # undefined control sequence 
--   most likely cause
+-   most likely cause: you misspelled a command, e.g. `\setcion{}` instead of `\section{}`
+- other possible cause: you forgot to close some of your `ea`'s with `\z`'s. 
 -   prototypical example
+``` 
+\setcion{Introduction}
+```
+
+```
+\ea
+ \ea Law 1
+ \ex Law 2
+
+Some text
+
+\ea
+ \ea Rule A
+ \ex Rule B 
+
+Some more text 
+
+\ea
+ \ea Error occurs here 
+ \ex ...
+```
+
+
+  
 -   remedy
+close the `\z`'s
 -  fixed example
+```
+\ea
+ \ea Law 1
+ \ex Law 2
+ \z
+\z
+
+Some text
+
+\ea
+ \ea Rule A
+ \ex Rule B 
+ \z
+\z
+
+Some more text 
+
+\ea
+ \ea Error occurs here 
+ \ex ...
+ \z
+\z
+```
 
 # missing $ inserted 
 -  most likely cause
