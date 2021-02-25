@@ -13,7 +13,7 @@ Authors in edited volumes are also printed with their affiliations. These can be
 ```
 
 ## Better formatting with line breaks
-You can make the author--affiliation list more readable by using page breaks:
+You can make the author-affiliation list more readable by using page breaks:
 ```latex
 \author{A. U. Thor\affiliation{University of the Moon} and 
         B. U. Thor\affiliation{University of the Solar System, Mercury; 
@@ -22,7 +22,7 @@ You can make the author--affiliation list more readable by using page breaks:
 ```
 
 ## Controlling whether output is in groups or not
-`langsci-affiliations` offers a number of customisations for the output of author--affiliation pairs. Maybe the most important decision is whether the authors are output in groups or not. Grouped authors receive superscripted indexes, and the indexes are resolved in the next line to their affiliations. Non-grouped authors receive one dedicated line for the name and one for the affiliation; whereas in grouped output, all authors are in a single line or multi-line, while all affiliations are grouped in the next line or multi-line.
+`langsci-affiliations` offers a number of customisations for the output of author-affiliation pairs. Maybe the most important decision is whether the authors are output in groups or not. Grouped authors receive superscripted indexes, and the indexes are resolved in the next line to their affiliations. Non-grouped authors receive one dedicated line for the name and one for the affiliation; whereas in grouped output, all authors are in a single line or multi-line, while all affiliations are grouped in the next line or multi-line.
 
 The standard output is grouped. If you'd like non-grouped output, place these lines in `localcommands.tex`:
 
