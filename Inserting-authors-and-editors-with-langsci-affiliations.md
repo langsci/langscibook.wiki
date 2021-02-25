@@ -1,0 +1,35 @@
+As of `langscibook` Version 2020-2.0, authors and their affiliations are processed with `langsci-affiliations`. Those that are interested in texnical details should have a look at the [CTAN page](https://ctan.org/pkg/langsci-affiliations), including its documentation.
+
+# Monographs
+For authors or editors of the book, please use the `\author{}` command in `localmetadata.tex`. Please separate all authors with `and`. Please _do not_ use `\and`.
+```latex
+\author{A. U. Thor and B. U. Thor and C. U. Thor}
+```
+
+# Chapters in edited volumes
+Authors in edited volumes are also printed with their affiliations. These can be given in `\affiliation{}` following the author name. Affiliations need to be separated by `;`.
+```latex
+\author{A. U. Thor\affiliation{University of the Moon} and B. U. Thor\affiliation{University of the Solar System, Mercury; Pluto Institute for the Science of Tiny Objects}}
+```
+
+## Better formatting with line breaks
+You can make the author--affiliation list more readable by using page breaks:
+```latex
+\author{A. U. Thor\affiliation{University of the Moon} and 
+        B. U. Thor\affiliation{University of the Solar System, Mercury; 
+                               Pluto Institute for the Science of Tiny Objects}
+        }
+```
+
+## Controlling whether output is in groups or not
+`langsci-affiliations` offers a number of customisations for the output of author--affiliation pairs. Maybe the most important decision is whether the authors are output in groups or not. Grouped authors receive superscripted indexes, and the indexes are resolved in the next line to their affiliations. Non-grouped authors receive one dedicated line for the name and one for the affiliation; whereas in grouped output, all authors are in a single line or multi-line, while all affiliations are grouped in the next line or multi-line.
+
+The standard output is grouped. If you'd like non-grouped output, place these lines in `localcommands.tex`:
+
+```latex
+\SetupAffiliations{output in groups = false, 
+                   separator between two = {\bigskip\\},
+                   separator between multiple = {\bigskip\\},
+                   separator between final two = {\bigskip\\}
+                   }
+```
