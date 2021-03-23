@@ -1,0 +1,3 @@
+- Alternative Publishing Models to Support Open Access: http://sparcopen.org/our-work/alternative-publishing-models/
+- The Costs of Publishing Monographs Toward a Transparent Methodology http://www.sr.ithaka.org/publications/the-costs-of-publishing-monographs/
+- http://www.cambridge.org/do/titles/open-access-and-humanities-contexts-controversies-and-future/

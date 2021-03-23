@@ -10,7 +10,7 @@ This error occurs when you add a `\todo{}` or a `\marginpar{}` to a footnote
 \footnote{John \todo{or Jim???} said this and that.}
 ```
 -  remedy
-use `\todo[inline]` instead
+use `\todo[inline]{}` instead
 -  fixed example
 ```
 \footnote[inline]{John \todo{or Jim???} said this and that.}
