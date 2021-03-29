@@ -3,6 +3,7 @@ A happy new year to you. This is the latest update on our activities since the l
 Welcome to all new subscribers.
 
 == new series ==
+
 blog post
 
 == 1600 pages book published ==
