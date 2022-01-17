@@ -33,3 +33,27 @@ The standard output is grouped. If you'd like non-grouped output, place these li
                    separator between final two = {\bigskip\\}
                    }
 ```
+
+## Shortcuts to styles
+[`langsci-optional.sty`](https://github.com/langsci/langscibook/blob/master/langsci-optional.sty#L367-L391) contains shortcuts to two common affiliation styles: (1) one author per line, without indexing, and (2) all authors in one paragraph with indexes, following a paragraph which resolves indexes to affiliations:
+
+```latex
+\AffiliationsWithoutIndexing{}
+\author{A. U. Thor\affiliation{Uni Versity} and E. di Tor\affilition{Mono Versity}}
+```
+### A. U. Thor
+Uni Versity
+
+### E. di Tor
+Mono Versity
+
+
+
+```latex
+\AffiliationsWithIndexing{}
+\author{A. U. Thor\affiliation{Uni Versity} and E. di Tor\affilition{Mono Versity}}
+```
+
+
+### A. U. Thor<sup>a</sup>, E. di Tor<sup>b</sup>
+<sup>a</sup> Uni Versity <sup>b</sup> Mono Versity
