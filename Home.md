@@ -15,8 +15,11 @@ This page is an index page which serves as a catalog for the other pages of this
 
 ### HowTos
  
-
 [[HowTos]]
+
+[[I've been asked to ensure “exhaustive subsectioning”, what does this mean?]]
+
+[[Inserting authors and editors with langsci affiliations]]
 
 ### Communication
 [[Group messages]]: information about Newsletters
