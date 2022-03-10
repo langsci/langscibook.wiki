@@ -1,7 +1,7 @@
 As of `langscibook` Version 2020-2.0, authors and their affiliations are processed with `langsci-affiliations`. Those that are interested in texnical details should have a look at the [CTAN page](https://ctan.org/pkg/langsci-affiliations), including its documentation.
 
 # Monographs
-For authors or editors of the book, please use the `\author{}` command in `localmetadata.tex`. Please separate all authors with `and`. Please _do not_ use `\and`.
+For authors or editors of the book, please use the `\author{}` command in `localmetadata.tex`. Please separate all authors with `and`, or, alternatively, `\and`.
 ```latex
 \author{A. U. Thor and B. U. Thor and C. U. Thor}
 ```
