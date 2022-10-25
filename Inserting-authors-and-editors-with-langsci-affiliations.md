@@ -32,6 +32,8 @@ Additionally, you need to provide directions of how the ORCID is printed. This s
   }
 ```
 
+The placement of the ORCID link is determined by the option `orcid placement`. Available options are `before`, `after`, and `none`. The default is `none`, which disables ORCID output.
+
 ## Better formatting with line breaks
 You can make the author-affiliation list more readable by using page breaks:
 ```latex
