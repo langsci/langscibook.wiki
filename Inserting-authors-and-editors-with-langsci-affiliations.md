@@ -12,6 +12,26 @@ Authors in edited volumes are also printed with their affiliations. These can be
 \author{A. U. Thor\affiliation{University of the Moon} and B. U. Thor\affiliation{University of the Solar System, Mercury; Pluto Institute for the Science of Tiny Objects}}
 ```
 
+## Adding ORCIDs
+If Version 1.1 or newer of `langsci-affiliations` is available in your project, you can store and print ORCIDs. Please enter `\orcid{<id>}` for each author that would like to have their ORCID printed. The order of `\affiliation` and `\orcid` does not matter:
+
+```latex
+\author{A. U. Thor\affiliation{University of the Moon}\affiliation{0000-0000-0000} and 
+        B. U. Thor\affiliation{1000-0000-0001}\affiliation{University of the Solar System, Mercury}
+        }
+```
+
+Additionally, you need to provide directions of how the ORCID is printed. This setting is configured externally to `langsci-affiliations`. Here is an example from a recent publication, using the `orcidlink` package:
+
+```latex
+% ORCIDs in langsci-affiliations 
+\definecolor{orcidlogocol}{cmyk}{0,0,0,1}
+\RenewDocumentCommand{\LinkToORCIDinAffiliations}{ +m }
+  {%
+    \,\orcidlink{#1}%
+  }
+```
+
 ## Better formatting with line breaks
 You can make the author-affiliation list more readable by using page breaks:
 ```latex
