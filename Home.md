@@ -21,6 +21,8 @@ This page is an index page which serves as a catalog for the other pages of this
 
 [[Inserting authors and editors with langsci affiliations]]
 
+[[Resolve the issue “headheight too low”]]
+
 ### Communication
 [[Group messages]]: information about Newsletters
  
