@@ -34,6 +34,12 @@ Additionally, you need to provide directions of how the ORCID is printed. This s
 
 The placement of the ORCID link is determined by the option `orcid placement`. Available options are `before`, `after`, and `none`. The default is `none`, which disables ORCID output.
 
+If you use ORCiDs, your `localcommands.tex` should have a dummy command that prevents the output of `\orcid` to appear in unwanted places:
+```latex
+\newcommand*{\orcid}[1]{}
+```
+If you're seeing ORCiDs at seemingly random places in your output, please check whether this line is present in your `localcommands.tex`.
+
 ## Better formatting with line breaks
 You can make the author-affiliation list more readable by using page breaks:
 ```latex
