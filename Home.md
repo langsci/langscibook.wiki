@@ -23,6 +23,8 @@ This page is an index page which serves as a catalog for the other pages of this
 
 [[Resolve the issue “headheight too low”]]
 
+[[Typing lists of abbreviations]]
+
 ### Communication
 [[Group messages]]: information about Newsletters
  
